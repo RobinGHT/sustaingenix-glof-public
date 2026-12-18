@@ -54,4 +54,5 @@ Population counts reflect **WorldPop 2020 (100 m)** residents located inside the
 * **Flood Bands (WGS 84 GeoJSON):** [`Low`](data/Thulagi_Marsyangdi_HAND_Low.geojson) · [`Medium`](data/Thulagi_Marsyangdi_HAND_Medium.geojson) · [`High`](data/Thulagi_Marsyangdi_HAND_High.geojson)
 * **7-Point Checkpoints:** [`Thulagi_Marsyangdi_Checkpoints.geojson`](data/Thulagi_Marsyangdi_Checkpoints.geojson)
 * **Exposure Summary CSV:** [`Thulagi_Marsyangdi_HAND_Master_MultiBandwidth_WorldPop.csv`](reports/Thulagi_Marsyangdi_HAND_Master_MultiBandwidth_WorldPop.csv)
-* **Technical Methodology:** [Public White Paper v3.1](../../PUBLIC_WHITEPAPER_Integrated_Multi-Hazard.pdf) *(edit filename here if needed)*
+* **Technical Methodology:** [Public White Paper v3.1](../../PUBLIC_WHITEPAPER_Integrated_Multi-Hazard-GLOF_Cascade_and_Spatial_Resilience_Framework_Across_High-Altitude_Alpine_Corridors.docx)
+
