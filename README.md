@@ -2,7 +2,7 @@
 
 Open-access screening layers, plain-English hazard briefings, and interactive checkpoint data for Glacial Lake Outburst Flood (GLOF) corridors in Nepal. Produced for adventure tour operators, local planners, insurers, journalists, and emergency-response stakeholders.
 
-> **Methodology & Technical Reference:** Full modeling assumptions, equations, and limitations are documented in the [Public White Paper v3.1](#) *(replace `#` with live URL)*.
+> **Methodology & Technical Reference:** Full modeling assumptions, equations, and limitations are documented in the [Public White Paper v3.1](PUBLIC_WHITEPAPER_Integrated_Multi-Hazard-GLOF_Cascade_and_Spatial_Resilience_Framework_Across_High-Altitude_Alpine_Corridors.docx) *(replace `#` with live URL)*.
 
 ## Disclaimer
 These layers are **Tier-1 regional screening products** derived from Height Above Nearest Drainage (HAND) flood-envelope modeling and 100 m WorldPop 2020 population rasters. They are designed to highlight relative flood corridors, arrival-time windows, and logistics vulnerabilities—**not** to serve as engineering-grade hydraulic designs or real-time warning systems.
