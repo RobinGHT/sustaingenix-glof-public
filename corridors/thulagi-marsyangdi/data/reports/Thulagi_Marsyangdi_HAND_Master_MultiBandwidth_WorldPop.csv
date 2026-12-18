@@ -1,0 +1,4 @@
+Corridor,Bandwidth,Flood_Depth_m,Core_HalfWidth_m,Dam_Height_m,Lake_Area_km2,Primary_Qp0_m3s,Secondary_Qp2_m3s,Terminus_Qp_m3s,Terminus_Total_Arrival_min,WorldPop_Baseline_Exposed,WorldPop_PeakSeason_3x_Exposed
+Thulagi_Marsyangdi_HAND,Low (A),15.0,45.0,45.0,1.145,7875.3,7909.9,2725.9,191.5,2924,8772
+Thulagi_Marsyangdi_HAND,Medium (B),22.0,65.0,65.0,1.145,7875.3,13925.3,4747.8,157.9,4348,13043
+Thulagi_Marsyangdi_HAND,High (C),32.0,90.0,90.0,1.145,7875.3,24481.7,8296.0,136.3,6038,18115
