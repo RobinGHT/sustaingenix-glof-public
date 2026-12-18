@@ -1,0 +1,15 @@
+{
+"type": "FeatureCollection",
+"name": "Thulagi_Marsyangdi_Checkpoints",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-05,
+"features": [
+{"type":"Feature","properties":{"name":"Thulagi Tsho (Glacial Lake — Flood Start)","arrival":"Starts here (0 min)","note":"Water volume: ~41.7 million m³ | Initial breach surge: ~7,875 m³/s","local_pop":"Source","label_text":"Thulagi Tsho (Glacial Lake — Flood Start)\nStarts here (0 min)\nWater volume: ~41.7 million m³\nInitial breach surge: ~7,875 m³/s"},"geometry":{"type":"Point","coordinates":[84.486,28.487]}},
+{"type":"Feature","properties":{"name":"Dona Khola Gorge","arrival":"25–35 min","note":"Steep canyon (picks up rocks & mud)","local_pop":"0 to 1","label_text":"Dona Khola Gorge\nFlood arrives: 25–35 min after breach\nSteep canyon (picks up rocks & mud)\nLocal people in flood path (Low–High): 0 to 1"},"geometry":{"type":"Point","coordinates":[84.415,28.515]}},
+{"type":"Feature","properties":{"name":"Dharapani Confluence","arrival":"50–70 min","note":"Landslide dam blocks river (45–90 m high)","local_pop":"90 to 130","label_text":"Dharapani Confluence\nFlood arrives: 50–70 min\nLandslide dam blocks river (45–90 m high)\nLocal people in flood path (Low–High): 90 to 130"},"geometry":{"type":"Point","coordinates":[84.361,28.508]}},
+{"type":"Feature","properties":{"name":"Tal Basin","arrival":"62–88 min","note":"Narrow valley (water rises quickly near lodges)","local_pop":"39 to 56","label_text":"Tal Basin\nFlood arrives: 62–88 min\nNarrow valley (water rises quickly near lodges)\nLocal people in flood path (Low–High): 39 to 56"},"geometry":{"type":"Point","coordinates":[84.374,28.468]}},
+{"type":"Feature","properties":{"name":"Khudi (Main Bus Stop)","arrival":"89–125 min","note":"Key road & evacuation hub","local_pop":"253 to 499","label_text":"Khudi (Main Bus Stop)\nFlood arrives: 89–125 min\nKey road & evacuation hub\nLocal people in flood path (Low–High): 253 to 499"},"geometry":{"type":"Point","coordinates":[84.353,28.283]}},
+{"type":"Feature","properties":{"name":"Lower Marsyangdi (Besisahar reach)","arrival":"109–153 min","note":"Flood wave spreads out & slows down","local_pop":"255 to 485","label_text":"Lower Marsyangdi (Besisahar reach)\nFlood arrives: 109–153 min\nFlood wave spreads out & slows down\nLocal people in flood path (Low–High): 255 to 485"},"geometry":{"type":"Point","coordinates":[84.376,28.227]}},
+{"type":"Feature","properties":{"name":"Palungtar Airport (End of Mapped Zone)","arrival":"136–191 min","note":"Primary lowland emergency airlift hub","local_pop":"121 to 361","label_text":"Palungtar Airport (End of Mapped Zone)\nFlood arrives: 136–191 min\nLocal people in flood path (Low–High): 121 to 361"},"geometry":{"type":"Point","coordinates":[84.464,28.037]}}
+]
+}
