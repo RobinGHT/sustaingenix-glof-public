@@ -2,7 +2,8 @@
 
 Open-access screening layers, plain-English hazard briefings, and interactive checkpoint data for Glacial Lake Outburst Flood (GLOF) corridors in Nepal. Produced for adventure tour operators, local planners, insurers, journalists, and emergency-response stakeholders.
 
-> **Methodology & Technical Reference:** Full modeling assumptions, equations, and limitations are documented in the [Public White Paper v3.1](PUBLIC_WHITEPAPER_Integrated_Multi-Hazard-GLOF_Cascade_and_Spatial_Resilience_Framework_ Across_High-Altitude_Alpine_Corridors.docx) .
+> **Methodology & Technical Reference:** Full modeling assumptions, equations, and limitations are documented in the [Public White Paper v3.1 (PDF)](./PUBLIC_WHITEPAPER_v3.1.pdf).
+) .
 
 ## Disclaimer
 
