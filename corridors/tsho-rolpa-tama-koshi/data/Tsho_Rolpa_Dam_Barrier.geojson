@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "Tsho_Rolpa_Dam_Barrier",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{"type":"Feature","properties":{"Name":"Chetchet_Dam_Crest","Height_m":45.0},"geometry":{"type":"LineString","coordinates":[[86.221648217727093,27.88211175361117],[86.223714641604559,27.881355249811186]]}}
+]
+}
