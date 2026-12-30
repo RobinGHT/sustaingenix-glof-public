@@ -1,0 +1,18 @@
+{
+"type": "FeatureCollection",
+"name": "Imja_Tsho_Key_Labels",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-15,
+"features": [
+{"type":"Feature","properties":{"id":null,"label":"Imja Tsho","dist_km":null,"arrival_t":null,"hazard_z":null,"impacts":null},"geometry":{"type":"Point","coordinates":[86.925766543346043,27.897797049170112]}},
+{"type":"Feature","properties":{"id":null,"label":"Chhukung","dist_km":null,"arrival_t":null,"hazard_z":null,"impacts":null},"geometry":{"type":"Point","coordinates":[86.871733325050542,27.904469860625355]}},
+{"type":"Feature","properties":{"id":null,"label":"Dingboche","dist_km":null,"arrival_t":null,"hazard_z":null,"impacts":null},"geometry":{"type":"Point","coordinates":[86.829667482668555,27.891952030061649]}},
+{"type":"Feature","properties":{"id":null,"label":"Pangboche","dist_km":null,"arrival_t":null,"hazard_z":null,"impacts":null},"geometry":{"type":"Point","coordinates":[86.792593958161035,27.855776473569314]}},
+{"type":"Feature","properties":{"id":null,"label":"Tengboche","dist_km":null,"arrival_t":null,"hazard_z":null,"impacts":null},"geometry":{"type":"Point","coordinates":[86.763860629240781,27.836018649326494]}},
+{"type":"Feature","properties":{"id":null,"label":"Namche","dist_km":"~24.5 km","arrival_t":"~1.3-1.6 hr","hazard_z":"High (gorge)","impacts":"Main town safe high above gorge (~3,440 m); Larja Bridge & river-level access trail exposed."},"geometry":{"type":"Point","coordinates":[86.710388041706878,27.804388091871132]}},
+{"type":"Feature","properties":{"id":null,"label":"Benkar","dist_km":"~29.0 km","arrival_t":"~1.6-2.0 hr","hazard_z":"High (0-15 m)","impacts":"Lower riverside lodges, terraced fields & suspension bridge crossings face direct flood impact."},"geometry":{"type":"Point","coordinates":[86.716849925134341,27.761701517317007]}},
+{"type":"Feature","properties":{"id":null,"label":"Phakding","dist_km":null,"arrival_t":null,"hazard_z":null,"impacts":null},"geometry":{"type":"Point","coordinates":[86.71282358691397,27.743436760771512]}},
+{"type":"Feature","properties":{"id":null,"label":"Lukla","dist_km":null,"arrival_t":null,"hazard_z":null,"impacts":null},"geometry":{"type":"Point","coordinates":[86.73103281333492,27.688238643285551]}},
+{"type":"Feature","properties":{"id":null,"label":"Dudh Koshi - Sun Koshi Confluence","dist_km":null,"arrival_t":null,"hazard_z":null,"impacts":null},"geometry":{"type":"Point","coordinates":[86.433598927209445,27.14891453374825]}}
+]
+}
