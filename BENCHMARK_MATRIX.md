@@ -6,8 +6,9 @@
 
 | Event / Corridor | Hazard Class & Trigger | Basis / Source | Breach / Source Volume | Peak Discharge / Velocity | Reach & Arrival Time | Exposure / Observed Impact |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Thulagi–Marsyangdi (Modeled)** | Moraine-dammed GLOF | Tier-1 HAND screening (15 m / 22 m / 32 m bands) | ~41.7M m³ breach | 7,875 m³/s primary; 2,726–8,296 m³/s at terminus | 109 km (136–191 min / ~2.3–3.2 hr to terminus) | 2,924–6,038 WorldPop 2020 baseline (8,772–18,115 peak-season 3×) |
-| **Tsho Rolpa–Tama Koshi (Modeled)** | Moraine-dammed GLOF | Tier-1 HAND screening (0–15 / 15–35 / 35–60 m) | ~69.5M m³ breach | 8,198 m³/s (20 m) to 26,662 m³/s (40 m) (NWS-BREACH, Maskey et al. 2024) | 108 km (~4 hr 10–30 min to peak at breach) | 43.31 km² across bands; 15,678 WorldPop 2020 residents (7,531 High / 4,264 Med / 3,883 Low) |
+| **Thulagi–Marsyangdi / Dona Tal (v3.2)** | Moraine-dammed GLOF + Dharapani dam barrier | v3.2 HAND (30 m DEM, 0–60 m) + lit. peak Q | 35.10M m³ lake (prior run ~41.7M m³) | Lit. ~1,400–5,400 m³/s (5–20 m breach; report: 1,399–5,334 m³/s) | 15–35 min to Dharapani; 2.5–4 hr to Besisahar | 52.58 km²; 26,872 WorldPop 2020 (~820–2,295/day transient) |
+| **Imja Tsho–Dudh Koshi (v3.2)** | Moraine-dammed GLOF + confluence barrier | v3.2 HAND (30 m DEM, 0–60 m) + lit. peak Q | 52.86M m³ lake (2016 −3.4 m lowering) | Lit. ~5,463 m³/s ref. up to ~35,000 m³/s (extreme scenario) | ~15–30 min Chhukung/Dingboche; 1.5–2.5 hr Phakding/Monjo | 37.91 km² primary (3,877 res.); 37.64 km² sec. breach (3,745 res.) |
+| **Tsho Rolpa–Tama Koshi (v3.2)** | Moraine-dammed GLOF + Chetchet barrier | v3.2 HAND (30 m DEM) + Maskey et al. (2024) | ~69.5M m³ lake (1.641 km²) | Lit. 8,198–26,662 m³/s (20–40 m NWS-BREACH; 20 m fut. 8,226–10,662) | 55–90 min to Chetchet; 108.09 km corridor | 30.967 km² primary (10,783 res.); 21.071 km² sec. breach (7,949 res.) |
 | **Thame GLOF (Aug 2024)** | Cascading failure of 2 glacial lakes | Observed event (PDNA 2026) | Not reported | Not reported | Localized valley (not reported) | Homes & tourism damaged; ~135 displaced |
 | **Lhende Khola–Bhotekoshi GLOF (8 Jul 2025)** | Supraglacial lake drainage (Purepu Glacier) | Observed event (PDNA 2026) | Not reported | Not reported | Localized border (not reported) | Rasuwagadhi border devastated; 9 dead, 19 missing |
 | **Melamchi Debris Flood (Jun–Jul 2021)** | Cascading debris flood | Observed event (PDNA 2026) | Not reported | ~3,000 m³/s peak | Valley corridor (not reported) | 21 dead; ~260 households destroyed; headworks buried |
@@ -22,5 +23,5 @@
 ## Notes & Disclaimers
 
 - **Modeled vs. Observed:** Modeled rows represent prospective screening outputs; historical rows reflect observed post-event figures compiled from the Government of Nepal National Planning Commission *Rasuwa–Bhotekoshi Flash Flood 2026 Post Disaster Needs Assessment (PDNA)* (supplemented by seismic/hydrologic reconstructions where noted).
-- **Cross-Report Reconciliation:** Matrix totals for Tsho Rolpa–Tama Koshi (`43.31 km²`, `15,678` residents) and Thulagi–Marsyangdi (`~41.7M m³`, `2,924–6,038` residents) reflect their respective benchmark/NWS-BREACH runs and differ from the v3.2 HAND screening summaries in `ght_web_map/docs` (`30.967 km²` / `10,783` primary for Tsho Rolpa; `52.58 km²` / `26,872` primary for Dona Tal).
-- **Last Updated:** December 2026
+- **Cross-Report Reconciliation:** v3.2 HAND and secondary-breach figures in the table match the canonical PDFs in `sustaingenix-glof-public`. Peak discharge (`m³/s`) entries for the three corridors are external literature benchmarks cited for comparability and are not outputs of the v3.2 HAND screening.
+- **Last Updated:** January 2027
